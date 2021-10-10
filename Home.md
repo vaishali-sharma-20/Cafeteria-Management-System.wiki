@@ -1,1 +1,1 @@
-_**# Welcome to the Cafeteria-Management-System wiki!**_![Cafe]<background-image="(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRIm2rIIXho-I5FFt79WzBqrht21rr8hMWVlQ&usqp=CAU)">
+_**# Welcome to the Cafeteria-Management-System wiki!**_
